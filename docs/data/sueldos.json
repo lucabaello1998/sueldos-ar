@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T22:08:35Z",
+  "generado": "2026-12-07T22:37:17Z",
   "fuente": "Computrabajo Argentina (avisos con salario publicado)",
   "url_fuente": "https://ar.computrabajo.com/",
   "metodologia": "Mediana de salarios publicados en avisos de Computrabajo Argentina, agrupados por rubro tech. Son avisos de empresas, no encuestas ni liquidaciones reales: solo reflejan a quienes declaran el monto, y un rango se resume con su punto medio. Los rubros con menos de 3 avisos quedan sin mediana y los de 3 o 4 se marcan como muestra chica.",
@@ -8,8 +8,8 @@
       "id": "desarrollo",
       "nombre": "Desarrollo (general)",
       "n": 3,
-      "ofertas": 60,
-      "con_salario": 22,
+      "ofertas": 61,
+      "con_salario": 23,
       "mediana": 2000000,
       "p25": 1100000,
       "p75": 2000000,
@@ -43,37 +43,16 @@
     {
       "id": "devops",
       "nombre": "DevOps / Infra",
-      "n": 7,
-      "ofertas": 95,
-      "con_salario": 26,
-      "mediana": 2000000,
-      "p25": 1500000,
-      "p75": 2600000,
+      "n": 4,
+      "ofertas": 98,
+      "con_salario": 27,
+      "mediana": 1650000,
+      "p25": 1436409,
+      "p75": 1850000,
       "min": 1245637,
-      "max": 3000000,
-      "suficiente": true,
+      "max": 2000000,
+      "suficiente": false,
       "avisos": [
-        {
-          "titulo": "Agente de Servicio al cliente",
-          "empresa": "MONTESINOS SOSA ANA GABRIELA",
-          "salario_min": 1500000,
-          "salario_max": 1500000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-agente-de-servicio-al-cliente-en-flores-C99EB4EE50508DAB61373E686DCF3405"
-        },
-        {
-          "titulo": "Analista de Planta de Efluentes",
-          "empresa": "PEPSICO INTERNACIONAL MEXICO",
-          "salario_min": 2400000,
-          "salario_max": 2400000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-planta-de-efluentes-planta-industrial-mar-del-plata-en-mar-del-plata-F2830D1134FEC4EC61373E686DCF3405"
-        },
-        {
-          "titulo": "Ingeniero/a para Jefe de Turno en gran empresa en expansión",
-          "empresa": "DOCTAS",
-          "salario_min": 3000000,
-          "salario_max": 3000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-para-jefe-de-turno-en-gran-empresa-en-expansion-turnos-rotativos-semanales-en-cordoba-D9F604E500EE314761373E686DCF3405"
-        },
         {
           "titulo": "Supervisor de Tienda",
           "empresa": "",
@@ -82,11 +61,11 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-tienda-estaciones-de-servicio-en-cinco-saltos-D2BADACAC9C5A9A461373E686DCF3405"
         },
         {
-          "titulo": "Tecnico en redes",
-          "empresa": "",
-          "salario_min": 2800000,
-          "salario_max": 2800000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-en-redes-soporte-it-y-redes-en-neuquen-65D8B70A625A92A361373E686DCF3405"
+          "titulo": "Técnico de Soporte e Infraestructura IT / Analista de Soporte",
+          "empresa": "Chaxxel",
+          "salario_min": 1800000,
+          "salario_max": 1800000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-e-infraestructura-it-analista-de-soporte-en-gral-pacheco-347A9F3182E4998561373E686DCF3405"
         },
         {
           "titulo": "desarrollador/a",
@@ -105,54 +84,75 @@
       ]
     },
     {
-      "id": "qa",
-      "nombre": "QA / Testing",
-      "n": 3,
-      "ofertas": 66,
-      "con_salario": 24,
-      "mediana": 1700000,
-      "p25": 1275000,
-      "p75": 1850000,
-      "min": 850000,
-      "max": 2000000,
-      "suficiente": false,
+      "id": "datos",
+      "nombre": "Datos",
+      "n": 5,
+      "ofertas": 116,
+      "con_salario": 30,
+      "mediana": 1600000,
+      "p25": 900000,
+      "p75": 2000000,
+      "min": 700000,
+      "max": 3000000,
+      "suficiente": true,
       "avisos": [
         {
-          "titulo": "Estudiante avanzado de Ing. Química",
-          "empresa": "Cedaga S.A",
-          "salario_min": 850000,
-          "salario_max": 850000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-estudiante-avanzado-de-ing-quimica-para-laboratorio-de-calidad-en-cordoba-642B517D4B6D2CCB61373E686DCF3405"
+          "titulo": "Analista de Recursos Humanos Soft",
+          "empresa": "",
+          "salario_min": 1600000,
+          "salario_max": 1600000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-recursos-humanos-soft-en-pilar-A4CE36B29FEB2C3561373E686DCF3405"
         },
         {
-          "titulo": "Responsable de Faena y Calidad – Planta Avícola",
-          "empresa": "",
+          "titulo": "Ingeniero Analista de Media y Alta Tension. Zona CABA",
+          "empresa": "Suministra SRL",
+          "salario_min": 3000000,
+          "salario_max": 3000000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-analista-de-media-y-alta-tension-zona-caba-en-recoleta-81A4E0349F87BF9661373E686DCF3405"
+        },
+        {
+          "titulo": "Ref. 21657: Analista de Operaciones y Datos",
+          "empresa": "ADN - Recursos Humanos",
           "salario_min": 2000000,
           "salario_max": 2000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-responsable-de-faena-y-calidad-planta-avicola-en-navarro-9446811EAA12CD4061373E686DCF3405"
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21657-analista-de-operaciones-y-datos-ituzaingo-prov-buenos-aires-en-ituzaingo-9C72851B81F44C5B61373E686DCF3405"
         },
         {
-          "titulo": "Responsable del área de calidad y BPM",
-          "empresa": "Tres Pasos",
-          "salario_min": 1700000,
-          "salario_max": 1700000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-responsable-del-area-de-calidad-y-bpm-en-tigre-F90CCE63D4819C7D61373E686DCF3405"
+          "titulo": "Telemarketer",
+          "empresa": "PL Comms",
+          "salario_min": 900000,
+          "salario_max": 900000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-telemarketer-asesor-telefonico-parttime-hasta-1800000-en-boulogne-D365B3C9FBCC9F1C61373E686DCF3405"
+        },
+        {
+          "titulo": "busqueda asesor de directv",
+          "empresa": "ALGIZ S. A. S",
+          "salario_min": 700000,
+          "salario_max": 700000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-busqueda-asesor-de-directv-call-mendoza-busca-a-los-mejores-vendedores-en-mendoza-D4F7921723BFE64961373E686DCF3405"
         }
       ]
     },
     {
       "id": "soporte",
       "nombre": "Soporte técnico",
-      "n": 4,
+      "n": 5,
       "ofertas": 60,
-      "con_salario": 14,
-      "mediana": 1300000,
-      "p25": 987500,
+      "con_salario": 15,
+      "mediana": 1400000,
+      "p25": 1200000,
       "p75": 1500000,
-      "min": 350000,
+      "min": 1200000,
       "max": 1800000,
-      "suficiente": false,
+      "suficiente": true,
       "avisos": [
+        {
+          "titulo": "Atención y Soporte Técnico – Máquinas de Coser",
+          "empresa": "ADN - Recursos Humanos",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-atencion-y-soporte-tecnico-maquinas-de-coser-villa-pueyrredon-en-villa-pueyrredon-123AC48DC0507FED61373E686DCF3405"
+        },
         {
           "titulo": "Soporte técnico Presencial",
           "empresa": "SIP Soluciones Informaticas Personalizadas",
@@ -168,80 +168,66 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-y-mesa-de-ayuda-presencial-en-san-isidro-BCAC7E7819EE18E861373E686DCF3405"
         },
         {
+          "titulo": "Tecnico de soporte e infraestructura IT",
+          "empresa": "CQR SISTEMAS S.R.L.",
+          "salario_min": 1500000,
+          "salario_max": 1500000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-e-infraestructura-it-en-san-nicolas-5EE94A52436B376761373E686DCF3405"
+        },
+        {
           "titulo": "Técnico de Soporte e Infraestructura IT / Analista de Soporte",
           "empresa": "Chaxxel",
           "salario_min": 1800000,
           "salario_max": 1800000,
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-e-infraestructura-it-analista-de-soporte-en-gral-pacheco-347A9F3182E4998561373E686DCF3405"
-        },
-        {
-          "titulo": "técnico soporte",
-          "empresa": "Starligh S.A.",
-          "salario_min": 350000,
-          "salario_max": 350000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-soporte-practica-profesionalizante-ppp-en-cordoba-B5421ECF40FD9F7861373E686DCF3405"
         }
       ]
     },
     {
-      "id": "datos",
-      "nombre": "Datos",
-      "n": 5,
-      "ofertas": 116,
-      "con_salario": 38,
-      "mediana": 1244145,
-      "p25": 900000,
-      "p75": 1500000,
-      "min": 313233,
-      "max": 2400000,
-      "suficiente": true,
+      "id": "backend",
+      "nombre": "Backend",
+      "n": 3,
+      "ofertas": 111,
+      "con_salario": 51,
+      "mediana": 1200000,
+      "p25": 700000,
+      "p75": 1350000,
+      "min": 200000,
+      "max": 1500000,
+      "suficiente": false,
       "avisos": [
         {
-          "titulo": "Analista de Planta de Efluentes",
-          "empresa": "PEPSICO INTERNACIONAL MEXICO",
-          "salario_min": 2400000,
-          "salario_max": 2400000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-planta-de-efluentes-planta-industrial-mar-del-plata-en-mar-del-plata-F2830D1134FEC4EC61373E686DCF3405"
+          "titulo": "Desarrollador BackEnd .Net Ssr",
+          "empresa": "WORK - IN",
+          "salario_min": 200000,
+          "salario_max": 200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-net-ssr-en-cordoba-881481796EACFB8561373E686DCF3405"
         },
         {
-          "titulo": "Proyectista",
-          "empresa": "IMHP S. A.",
+          "titulo": "Ingeniero/a Informático/a o Licenciado/a en Informática",
+          "empresa": "",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-informaticoa-o-licenciadoa-en-informatica-analista-de-procesos-automatizacion-e-ia-en-parque-patricios-F73A872B39B6195861373E686DCF3405"
+        },
+        {
+          "titulo": "técnico electrónico",
+          "empresa": "",
           "salario_min": 1500000,
           "salario_max": 1500000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-proyectista-con-experiencia-en-pilar-17DB64D4BB5AA5BE61373E686DCF3405"
-        },
-        {
-          "titulo": "Ref. 20831: Implementador de sistema / Líder de proyectos / Don Torcuato",
-          "empresa": "ADN - Recursos Humanos",
-          "salario_min": 1244145,
-          "salario_max": 1244145,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-20831-implementador-de-sistema-lider-de-proyectos-don-torcuato-tigre-prov-bs-as--2-vacantes-en-tigre-E58142FB5A6E58F161373E686DCF3405"
-        },
-        {
-          "titulo": "Ref. 21429: Analista Funcional de Operaciones / Híbrido Olivos Prov. Bs As",
-          "empresa": "ADN - Recursos Humanos",
-          "salario_min": 313233,
-          "salario_max": 313233,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21429-analista-funcional-de-operaciones-hibrido-olivos-prov-bs-as-en-olivos-02ADEC858C8E217261373E686DCF3405"
-        },
-        {
-          "titulo": "Telemarketer",
-          "empresa": "PL Comms",
-          "salario_min": 900000,
-          "salario_max": 900000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-telemarketer-asesor-telefonico-parttime-hasta-1800000-en-boulogne-D365B3C9FBCC9F1C61373E686DCF3405"
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-electronico-diagnostico-y-reparacion-de-componentes-en-coghlan-A4E520DBA3A995AD61373E686DCF3405"
         }
       ]
     },
     {
       "id": "funcional",
       "nombre": "Análisis funcional",
-      "n": 8,
-      "ofertas": 107,
-      "con_salario": 42,
-      "mediana": 1100000,
-      "p25": 570734,
-      "p75": 2125000,
+      "n": 7,
+      "ofertas": 106,
+      "con_salario": 34,
+      "mediana": 1200000,
+      "p25": 541469,
+      "p75": 2250000,
       "min": 313233,
       "max": 3500000,
       "suficiente": true,
@@ -252,13 +238,6 @@
           "salario_min": 2500000,
           "salario_max": 2500000,
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-ssr-en-palermo-6FC2EF3A12310DEA61373E686DCF3405"
-        },
-        {
-          "titulo": "Analista de Comercio Exterior",
-          "empresa": "CCM SA",
-          "salario_min": 1000000,
-          "salario_max": 1000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-comercio-exterior-part-time-en-villa-gdor-galvez-55708A69C69370DF61373E686DCF3405"
         },
         {
           "titulo": "Analista de Proveedores con manejo de sistema Tango Zona Villa Lugano",
@@ -282,11 +261,11 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-power-buillder-appeon-soporte-y-mantenimiento-evolutivo-en-recoleta-DA883BB113A5F48D61373E686DCF3405"
         },
         {
-          "titulo": "Editor/a con perfil tecnológico para formarse como Analista PIM",
-          "empresa": "CRITERIA Smart Cataloging",
+          "titulo": "Ingeniero/a Informático/a o Licenciado/a en Informática",
+          "empresa": "",
           "salario_min": 1200000,
           "salario_max": 1200000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-editora-con-perfil-tecnologico-para-formarse-como-analista-pim-en-mar-del-plata-B30D80DE35038F2B61373E686DCF3405"
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenieroa-informaticoa-o-licenciadoa-en-informatica-analista-de-procesos-automatizacion-e-ia-en-parque-patricios-F73A872B39B6195861373E686DCF3405"
         },
         {
           "titulo": "Ref. 21429: Analista Funcional de Operaciones / Híbrido Olivos Prov. Bs As",
@@ -300,80 +279,29 @@
           "empresa": "ADN - Recursos Humanos",
           "salario_min": 482938,
           "salario_max": 482938,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21445-consultor-funcional-odoo-hibrido-nunez-caba-en-nunez-26C915E701328AE561373E686DCF3405"
-        }
-      ]
-    },
-    {
-      "id": "backend",
-      "nombre": "Backend",
-      "n": 4,
-      "ofertas": 112,
-      "con_salario": 47,
-      "mediana": 997072,
-      "p25": 612500,
-      "p75": 1683109,
-      "min": 200000,
-      "max": 3000000,
-      "suficiente": false,
-      "avisos": [
-        {
-          "titulo": "Desarrollador BackEnd .Net Ssr",
-          "empresa": "WORK - IN",
-          "salario_min": 200000,
-          "salario_max": 200000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-net-ssr-en-cordoba-881481796EACFB8561373E686DCF3405"
-        },
-        {
-          "titulo": "Ref. 20831: Implementador de sistema / Líder de proyectos / Don Torcuato",
-          "empresa": "ADN - Recursos Humanos",
-          "salario_min": 1244145,
-          "salario_max": 1244145,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-20831-implementador-de-sistema-lider-de-proyectos-don-torcuato-tigre-prov-bs-as--2-vacantes-en-tigre-E58142FB5A6E58F161373E686DCF3405"
-        },
-        {
-          "titulo": "Técnico electrónico Jr",
-          "empresa": "Pullmen RRHH",
-          "salario_min": 750000,
-          "salario_max": 750000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-electronico-jr-zescobar-en-escobar-D661A2DBDAE71EA761373E686DCF3405"
-        },
-        {
-          "titulo": "tecnico electronico",
-          "empresa": "LATORRE PESAJE S R L",
-          "salario_min": 3000000,
-          "salario_max": 3000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-electronico-en-rosario-59EDAA2D08C89F5461373E686DCF3405"
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21445-consultor-funcional-odoo-hibrido-nunez-caba-en-nunez-84B4F1BA89E6D08461373E686DCF3405"
         }
       ]
     },
     {
       "id": "frontend",
       "nombre": "Frontend",
-      "n": 1,
+      "n": 0,
       "ofertas": 18,
-      "con_salario": 4,
+      "con_salario": 3,
       "mediana": null,
       "p25": null,
       "p75": null,
-      "min": 1244145,
-      "max": 1244145,
+      "min": null,
+      "max": null,
       "suficiente": false,
-      "avisos": [
-        {
-          "titulo": "Ref. 20831: Implementador de sistema / Líder de proyectos / Don Torcuato",
-          "empresa": "ADN - Recursos Humanos",
-          "salario_min": 1244145,
-          "salario_max": 1244145,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-20831-implementador-de-sistema-lider-de-proyectos-don-torcuato-tigre-prov-bs-as--2-vacantes-en-tigre-E58142FB5A6E58F161373E686DCF3405"
-        }
-      ]
+      "avisos": []
     },
     {
       "id": "full-stack",
       "nombre": "Full Stack",
       "n": 0,
-      "ofertas": 16,
+      "ofertas": 17,
       "con_salario": 6,
       "mediana": null,
       "p25": null,
@@ -382,32 +310,54 @@
       "max": null,
       "suficiente": false,
       "avisos": []
+    },
+    {
+      "id": "qa",
+      "nombre": "QA / Testing",
+      "n": 1,
+      "ofertas": 62,
+      "con_salario": 25,
+      "mediana": null,
+      "p25": null,
+      "p75": null,
+      "min": 2000000,
+      "max": 2000000,
+      "suficiente": false,
+      "avisos": [
+        {
+          "titulo": "Responsable de Faena y Calidad – Planta Avícola",
+          "empresa": "",
+          "salario_min": 2000000,
+          "salario_max": 2000000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-responsable-de-faena-y-calidad-planta-avicola-en-navarro-9446811EAA12CD4061373E686DCF3405"
+        }
+      ]
     }
   ],
   "mediana_general": 1500000,
-  "n_general": 29,
+  "n_general": 24,
   "descartados": {
-    "fuera_de_rango": 9,
-    "centinela": 145,
+    "fuera_de_rango": 12,
+    "centinela": 144,
     "spam": 0,
-    "no_tech": 28,
-    "duplicado": 4,
-    "atipico": 2
+    "no_tech": 27,
+    "duplicado": 0,
+    "atipico": 3
   },
   "transparencia": {
-    "ofertas_unicas": 516,
-    "declaran_salario": 180,
-    "declaran_salario_pct": 34.9,
-    "monto_plausible": 33,
-    "monto_plausible_pct": 18.3,
+    "ofertas_unicas": 530,
+    "declaran_salario": 186,
+    "declaran_salario_pct": 35.1,
+    "monto_plausible": 27,
+    "monto_plausible_pct": 14.5,
     "montos_repetidos": []
   },
   "resumen_corrida": {
     "terminos_consultados": 18,
     "terminos_sin_datos": [],
-    "avisos_recolectados": 650,
-    "avisos_utilizables": 29,
-    "sin_salario_publicado": 427,
+    "avisos_recolectados": 649,
+    "avisos_utilizables": 24,
+    "sin_salario_publicado": 435,
     "filtros": {
       "minimo_pesos": 150000,
       "maximo_pesos": 20000000,
