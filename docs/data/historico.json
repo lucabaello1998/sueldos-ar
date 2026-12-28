@@ -514,6 +514,57 @@
           "n": 0
         }
       ]
+    },
+    {
+      "fecha": "2026-12-28",
+      "mediana_general": 1500000,
+      "rubros": [
+        {
+          "id": "funcional",
+          "mediana": 1850000,
+          "n": 4
+        },
+        {
+          "id": "qa",
+          "mediana": 1800000,
+          "n": 3
+        },
+        {
+          "id": "devops",
+          "mediana": 1570000,
+          "n": 6
+        },
+        {
+          "id": "soporte",
+          "mediana": 1400000,
+          "n": 5
+        },
+        {
+          "id": "datos",
+          "mediana": 1300000,
+          "n": 5
+        },
+        {
+          "id": "backend",
+          "mediana": 1200000,
+          "n": 5
+        },
+        {
+          "id": "desarrollo",
+          "mediana": 600000,
+          "n": 4
+        },
+        {
+          "id": "frontend",
+          "mediana": null,
+          "n": 1
+        },
+        {
+          "id": "full-stack",
+          "mediana": null,
+          "n": 0
+        }
+      ]
     }
   ]
 }

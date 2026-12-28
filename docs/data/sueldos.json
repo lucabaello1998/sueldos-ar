@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T18:43:21Z",
+  "generado": "2026-12-28T19:52:20Z",
   "fuente": "Computrabajo Argentina (avisos con salario publicado)",
   "url_fuente": "https://ar.computrabajo.com/",
   "metodologia": "Mediana de salarios publicados en avisos de Computrabajo Argentina, agrupados por rubro tech. Son avisos de empresas, no encuestas ni liquidaciones reales: solo reflejan a quienes declaran el monto, y un rango se resume con su punto medio. Los rubros con menos de 3 avisos quedan sin mediana y los de 3 o 4 se marcan como muestra chica.",
@@ -7,23 +7,16 @@
     {
       "id": "funcional",
       "nombre": "Análisis funcional",
-      "n": 6,
-      "ofertas": 103,
-      "con_salario": 37,
-      "mediana": 2150000,
-      "p25": 1250000,
-      "p75": 2450000,
-      "min": 482938,
+      "n": 4,
+      "ofertas": 105,
+      "con_salario": 40,
+      "mediana": 1850000,
+      "p25": 1195575,
+      "p75": 2750000,
+      "min": 1182300,
       "max": 3500000,
-      "suficiente": true,
+      "suficiente": false,
       "avisos": [
-        {
-          "titulo": "Analista Corporativo/a de Sistema de Gestión de Calidad",
-          "empresa": "CIRUGIA ALEMANA INSUMOS MEDICOS SOCIEDAD ANONIMA",
-          "salario_min": 1000000,
-          "salario_max": 1000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-corporativoa-de-sistema-de-gestion-de-calidad-en-tortuguitas-4BE987CCBECE037761373E686DCF3405"
-        },
         {
           "titulo": "Analista Funcional Ssr",
           "empresa": "CapitalHumano",
@@ -32,18 +25,18 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-funcional-ssr-en-palermo-6FC2EF3A12310DEA61373E686DCF3405"
         },
         {
-          "titulo": "Analista de Proveedores Sr. Zona Villa Soldati",
-          "empresa": "Agv Recursos Humanos",
-          "salario_min": 2300000,
-          "salario_max": 2300000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-proveedores-sr-zona-villa-soldati-en-villa-soldati-8EBA04799ACB75A761373E686DCF3405"
+          "titulo": "Analista de Estrategia para Call Center de Cobranzas.",
+          "empresa": "BG BPO S.A",
+          "salario_min": 1182300,
+          "salario_max": 1182300,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-estrategia-para-call-center-de-cobranzas-planificador-para-call-center-bpo-en-san-nicolas-CA2BABF5DB7FD66D61373E686DCF3405"
         },
         {
-          "titulo": "Analista de Proveedores con manejo de sistema Tango Zona Villa Lugano",
-          "empresa": "Agv Recursos Humanos",
-          "salario_min": 2000000,
-          "salario_max": 2000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-proveedores-con-manejo-de-sistema-tango-zona-villa-lugano-en-villa-lugano-8181DA30686F116961373E686DCF3405"
+          "titulo": "Analista de compras en santa rosa de calamuchita",
+          "empresa": "LideRHa",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-compras-en-santa-rosa-de-calamuchita-en-calamuchita-53FB15F42FF9775C61373E686DCF3405"
         },
         {
           "titulo": "Desarrollador Power Buillder Appeon",
@@ -51,13 +44,42 @@
           "salario_min": 3500000,
           "salario_max": 3500000,
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-power-buillder-appeon-soporte-y-mantenimiento-evolutivo-en-recoleta-DA883BB113A5F48D61373E686DCF3405"
+        }
+      ]
+    },
+    {
+      "id": "qa",
+      "nombre": "QA / Testing",
+      "n": 3,
+      "ofertas": 66,
+      "con_salario": 19,
+      "mediana": 1800000,
+      "p25": 1400000,
+      "p75": 1913700,
+      "min": 1000000,
+      "max": 2027400,
+      "suficiente": false,
+      "avisos": [
+        {
+          "titulo": "Analista de calidad ( Técnico Químico o Alimentación)",
+          "empresa": "EXTRAMEN Empresa de Servicios Eventuales SRL",
+          "salario_min": 1000000,
+          "salario_max": 1000000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-calidad-tecnico-quimico-o-alimentacion-en-san-martin-E4EF5B0DFCA57B6661373E686DCF3405"
         },
         {
-          "titulo": "Ref. 21445: Consultor Funcional Odoo / Híbrido Núñez CABA",
-          "empresa": "ADN - Recursos Humanos",
-          "salario_min": 482938,
-          "salario_max": 482938,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ref-21445-consultor-funcional-odoo-hibrido-nunez-caba-en-nunez-40D9DCCD4639B3D261373E686DCF3405"
+          "titulo": "Auditor Interno de Calidad",
+          "empresa": "",
+          "salario_min": 1800000,
+          "salario_max": 1800000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auditor-interno-de-calidad-en-lanus-F47AD872DE545AD961373E686DCF3405"
+        },
+        {
+          "titulo": "Jefe/a de control de calidad Zona Merlo",
+          "empresa": "Grupo Gestión",
+          "salario_min": 2027400,
+          "salario_max": 2027400,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefea-de-control-de-calidad-zona-merlo-en-merlo-034438244A48D7C961373E686DCF3405"
         }
       ]
     },
@@ -65,22 +87,15 @@
       "id": "devops",
       "nombre": "DevOps / Infra",
       "n": 6,
-      "ofertas": 95,
-      "con_salario": 23,
-      "mediana": 1550000,
+      "ofertas": 93,
+      "con_salario": 29,
+      "mediana": 1570000,
       "p25": 1500000,
-      "p75": 1630000,
+      "p75": 1677238,
       "min": 1400000,
-      "max": 1689650,
+      "max": 2000000,
       "suficiente": true,
       "avisos": [
-        {
-          "titulo": "Encargado de depósito",
-          "empresa": "",
-          "salario_min": 1600000,
-          "salario_max": 1600000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargado-de-deposito-jorndada-completa-con-experiencia-en-la-plata-DDD36E3D472B733461373E686DCF3405"
-        },
         {
           "titulo": "Generalista de Recursos Humanos",
           "empresa": "",
@@ -96,13 +111,6 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-oficial-especializadoa-de-fraccionamiento-rotativo-operario-en-cordoba-D044F024A532269261373E686DCF3405"
         },
         {
-          "titulo": "Operador de Monitoreo",
-          "empresa": "S.P. Seguridad Privada",
-          "salario_min": 1500000,
-          "salario_max": 1500000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-operador-de-monitoreo-en-la-plata-907DB9238570975161373E686DCF3405"
-        },
-        {
           "titulo": "Tecnico de Soporte y Mesa de Ayuda",
           "empresa": "",
           "salario_min": 1400000,
@@ -115,22 +123,50 @@
           "salario_min": 1689650,
           "salario_max": 1689650,
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vigilador-general-en-centenario-y-neuquen-capital-en-neuquen-7D323C1C64C59A5461373E686DCF3405"
+        },
+        {
+          "titulo": "desarrollador/a",
+          "empresa": "PINEDO JULIETA SOLEDAD",
+          "salario_min": 2000000,
+          "salario_max": 2000000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrolladora-en-mar-del-plata-146EB7FAF4DDF0B361373E686DCF3405"
+        },
+        {
+          "titulo": "encargado gastronomico",
+          "empresa": "Branding",
+          "salario_min": 1500000,
+          "salario_max": 1500000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargado-gastronomico-turnos-rotativos-en-villa-carlos-paz-59DE45CFEB3EC47D61373E686DCF3405"
         }
       ]
     },
     {
       "id": "soporte",
       "nombre": "Soporte técnico",
-      "n": 4,
-      "ofertas": 59,
-      "con_salario": 15,
-      "mediana": 1500000,
-      "p25": 1475000,
-      "p75": 1575000,
-      "min": 1400000,
-      "max": 1800000,
-      "suficiente": false,
+      "n": 5,
+      "ofertas": 60,
+      "con_salario": 14,
+      "mediana": 1400000,
+      "p25": 1200000,
+      "p75": 1500000,
+      "min": 1200000,
+      "max": 1500000,
+      "suficiente": true,
       "avisos": [
+        {
+          "titulo": "Soporte Técnico Nivel 1",
+          "empresa": "Inter San Martín",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-tecnico-nivel-1-mesa-de-ayuda-en-san-martin-84DD2E03083AF23361373E686DCF3405"
+        },
+        {
+          "titulo": "Soporte técnico Presencial",
+          "empresa": "SIP Soluciones Informaticas Personalizadas",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-soporte-tecnico-presencial-en-san-justo-4A840FC087CB433161373E686DCF3405"
+        },
         {
           "titulo": "Tecnico de Soporte y Mesa de Ayuda",
           "empresa": "",
@@ -146,13 +182,6 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-e-infraestructura-it-en-san-nicolas-5EE94A52436B376761373E686DCF3405"
         },
         {
-          "titulo": "Técnico de Soporte e Infraestructura IT / Analista de Soporte",
-          "empresa": "Chaxxel",
-          "salario_min": 1800000,
-          "salario_max": 1800000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-de-soporte-e-infraestructura-it-analista-de-soporte-en-gral-pacheco-347A9F3182E4998561373E686DCF3405"
-        },
-        {
           "titulo": "Técnico de soporte",
           "empresa": "EXPERTICE S A",
           "salario_min": 1500000,
@@ -164,15 +193,15 @@
     {
       "id": "datos",
       "nombre": "Datos",
-      "n": 4,
-      "ofertas": 112,
-      "con_salario": 28,
-      "mediana": 1241150,
-      "p25": 1136725,
-      "p75": 1475000,
+      "n": 5,
+      "ofertas": 114,
+      "con_salario": 37,
+      "mediana": 1300000,
+      "p25": 1182300,
+      "p75": 2000000,
       "min": 1000000,
-      "max": 2000000,
-      "suficiente": false,
+      "max": 2200000,
+      "suficiente": true,
       "avisos": [
         {
           "titulo": "Analista de Estrategia para Call Center de Cobranzas.",
@@ -196,6 +225,13 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-backoffice-para-callcenter-de-cobranzas-back-office-en-monserrat-122933A0E3C2131D61373E686DCF3405"
         },
         {
+          "titulo": "Ejecutivo de Cuentas",
+          "empresa": "Pullmen RRHH",
+          "salario_min": 2200000,
+          "salario_max": 2200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-de-cuentas-kam-en-quilmes-5718E59C32F7DE7461373E686DCF3405"
+        },
+        {
           "titulo": "Ref. 21657: Analista de Operaciones y Datos",
           "empresa": "ADN - Recursos Humanos",
           "salario_min": 2000000,
@@ -205,17 +241,67 @@
       ]
     },
     {
-      "id": "desarrollo",
-      "nombre": "Desarrollo (general)",
+      "id": "backend",
+      "nombre": "Backend",
       "n": 5,
-      "ofertas": 60,
-      "con_salario": 17,
-      "mediana": 1000000,
+      "ofertas": 98,
+      "con_salario": 39,
+      "mediana": 1200000,
       "p25": 200000,
-      "p75": 2000000,
+      "p75": 1800000,
       "min": 150000,
       "max": 2000000,
       "suficiente": true,
+      "avisos": [
+        {
+          "titulo": "Colaborador de Infraestructura Informático",
+          "empresa": "IRT Medicina Laboral",
+          "salario_min": 2000000,
+          "salario_max": 2000000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-colaborador-de-infraestructura-informatico-rosario-en-rosario-C9E94FD09716641761373E686DCF3405"
+        },
+        {
+          "titulo": "Desarrollador .net",
+          "empresa": "BrickellPay",
+          "salario_min": 150000,
+          "salario_max": 150000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-junior-c-blazor-azure-en-palermo-D46411A25F7D45C361373E686DCF3405"
+        },
+        {
+          "titulo": "Desarrollador BackEnd .Net Ssr",
+          "empresa": "WORK - IN",
+          "salario_min": 200000,
+          "salario_max": 200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-net-ssr-en-cordoba-881481796EACFB8561373E686DCF3405"
+        },
+        {
+          "titulo": "Técnico Electrónico / Eléctrico",
+          "empresa": "",
+          "salario_min": 1200000,
+          "salario_max": 1200000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tecnico-electronico-electrico-en-3-de-febrero-316FF8441B7C28F361373E686DCF3405"
+        },
+        {
+          "titulo": "oficial herrero",
+          "empresa": "INYEX INDUSTRIAL Y COMERCIAL SRL",
+          "salario_min": 1800000,
+          "salario_max": 1800000,
+          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-oficial-herrero-vehiculo-pesados-en-pilar-A150F82682420AE261373E686DCF3405"
+        }
+      ]
+    },
+    {
+      "id": "desarrollo",
+      "nombre": "Desarrollo (general)",
+      "n": 4,
+      "ofertas": 61,
+      "con_salario": 18,
+      "mediana": 600000,
+      "p25": 187500,
+      "p75": 1250000,
+      "min": 150000,
+      "max": 2000000,
+      "suficiente": false,
       "avisos": [
         {
           "titulo": "Desarrollador .net",
@@ -239,13 +325,6 @@
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-rpa-blue-prism-power-platform-ssr-remoto-argentina-en-3-de-febrero-7314AD3C13ED332461373E686DCF3405"
         },
         {
-          "titulo": "Desarrollador de Negocios",
-          "empresa": "FLASHBOX DELIVERY S.R.L",
-          "salario_min": 2000000,
-          "salario_max": 2000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-de-negocios-en-boca-79613A94C5A6109E61373E686DCF3405"
-        },
-        {
           "titulo": "Tecnico instalador y programador de domotica",
           "empresa": "Merline",
           "salario_min": 1000000,
@@ -255,97 +334,33 @@
       ]
     },
     {
-      "id": "qa",
-      "nombre": "QA / Testing",
-      "n": 3,
-      "ofertas": 66,
-      "con_salario": 16,
-      "mediana": 1000000,
-      "p25": 1000000,
-      "p75": 1400000,
-      "min": 1000000,
-      "max": 1800000,
-      "suficiente": false,
-      "avisos": [
-        {
-          "titulo": "Analista Corporativo/a de Sistema de Gestión de Calidad",
-          "empresa": "CIRUGIA ALEMANA INSUMOS MEDICOS SOCIEDAD ANONIMA",
-          "salario_min": 1000000,
-          "salario_max": 1000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-corporativoa-de-sistema-de-gestion-de-calidad-en-tortuguitas-4BE987CCBECE037761373E686DCF3405"
-        },
-        {
-          "titulo": "Analista de calidad ( Técnico Químico o Alimentación)",
-          "empresa": "EXTRAMEN Empresa de Servicios Eventuales SRL",
-          "salario_min": 1000000,
-          "salario_max": 1000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-calidad-tecnico-quimico-o-alimentacion-en-san-martin-E4EF5B0DFCA57B6661373E686DCF3405"
-        },
-        {
-          "titulo": "Auditor Interno de Calidad",
-          "empresa": "",
-          "salario_min": 1800000,
-          "salario_max": 1800000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auditor-interno-de-calidad-en-lanus-F47AD872DE545AD961373E686DCF3405"
-        }
-      ]
-    },
-    {
-      "id": "backend",
-      "nombre": "Backend",
-      "n": 3,
-      "ofertas": 96,
-      "con_salario": 39,
-      "mediana": 200000,
-      "p25": 175000,
-      "p75": 600000,
+      "id": "frontend",
+      "nombre": "Frontend",
+      "n": 1,
+      "ofertas": 19,
+      "con_salario": 6,
+      "mediana": null,
+      "p25": null,
+      "p75": null,
       "min": 150000,
-      "max": 1000000,
+      "max": 150000,
       "suficiente": false,
       "avisos": [
-        {
-          "titulo": "Analista Corporativo/a de Sistema de Gestión de Calidad",
-          "empresa": "CIRUGIA ALEMANA INSUMOS MEDICOS SOCIEDAD ANONIMA",
-          "salario_min": 1000000,
-          "salario_max": 1000000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-corporativoa-de-sistema-de-gestion-de-calidad-en-tortuguitas-4BE987CCBECE037761373E686DCF3405"
-        },
         {
           "titulo": "Desarrollador .net",
           "empresa": "BrickellPay",
           "salario_min": 150000,
           "salario_max": 150000,
           "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-net-junior-c-blazor-azure-en-palermo-D46411A25F7D45C361373E686DCF3405"
-        },
-        {
-          "titulo": "Desarrollador BackEnd .Net Ssr",
-          "empresa": "WORK - IN",
-          "salario_min": 200000,
-          "salario_max": 200000,
-          "url": "https://ar.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-desarrollador-backend-net-ssr-en-cordoba-881481796EACFB8561373E686DCF3405"
         }
       ]
-    },
-    {
-      "id": "frontend",
-      "nombre": "Frontend",
-      "n": 0,
-      "ofertas": 12,
-      "con_salario": 2,
-      "mediana": null,
-      "p25": null,
-      "p75": null,
-      "min": null,
-      "max": null,
-      "suficiente": false,
-      "avisos": []
     },
     {
       "id": "full-stack",
       "nombre": "Full Stack",
       "n": 0,
-      "ofertas": 14,
-      "con_salario": 5,
+      "ofertas": 16,
+      "con_salario": 7,
       "mediana": null,
       "p25": null,
       "p75": null,
@@ -356,29 +371,31 @@
     }
   ],
   "mediana_general": 1500000,
-  "n_general": 26,
+  "n_general": 28,
   "descartados": {
-    "fuera_de_rango": 12,
-    "centinela": 119,
+    "fuera_de_rango": 11,
+    "centinela": 138,
     "spam": 3,
-    "no_tech": 12,
-    "duplicado": 2,
+    "no_tech": 21,
+    "duplicado": 0,
     "atipico": 3
   },
   "transparencia": {
-    "ofertas_unicas": 496,
-    "declaran_salario": 150,
-    "declaran_salario_pct": 30.2,
-    "monto_plausible": 33,
-    "monto_plausible_pct": 22.0,
-    "montos_repetidos": []
+    "ofertas_unicas": 497,
+    "declaran_salario": 164,
+    "declaran_salario_pct": 33.0,
+    "monto_plausible": 32,
+    "monto_plausible_pct": 19.5,
+    "montos_repetidos": [
+      482938
+    ]
   },
   "resumen_corrida": {
     "terminos_consultados": 18,
     "terminos_sin_datos": [],
-    "avisos_recolectados": 617,
-    "avisos_utilizables": 26,
-    "sin_salario_publicado": 435,
+    "avisos_recolectados": 632,
+    "avisos_utilizables": 28,
+    "sin_salario_publicado": 423,
     "filtros": {
       "minimo_pesos": 150000,
       "maximo_pesos": 20000000,
